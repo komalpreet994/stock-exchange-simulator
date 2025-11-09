@@ -1,0 +1,46 @@
+Stock Exchange Simulator - Project Structure
+============================================
+
+mini-project/
+│
+├── README.md                    # Project overview and quick start
+├── run.sh                       # Build and run script
+├── exchange                     # Executable (created after build)
+│
+├── src/                         # Source files (.cpp)
+│   ├── main.cpp                 # Main program entry point
+│   ├── Order.cpp                # Order class implementation
+│   ├── OrderBook.cpp            # OrderBook implementation
+│   ├── MatchingEngine.cpp       # Matching engine implementation
+│   └── Parser.cpp               # Command parser implementation
+│
+├── include/                     # Header files (.h)
+│   ├── Order.h                  # Order class definition
+│   ├── OrderBook.h              # OrderBook class definition
+│   ├── MatchingEngine.h         # MatchingEngine class definition
+│   └── Parser.h                 # Parser class definition
+│
+└── docs/                        # Documentation files
+    ├── README.md                # Complete project documentation
+    ├── QUICK_START.md           # Quick reference guide
+    ├── VIVA_QUESTIONS.md        # 45+ viva questions with answers
+    ├── PROJECT_SUMMARY.md       # Technical summary and highlights
+    ├── INDEX.md                 # Navigation guide
+    ├── COMPLETION_REPORT.md     # Project completion report
+    └── test_commands.txt        # Sample test commands
+
+Total Files: 18
+- Source files: 5 (.cpp)
+- Header files: 4 (.h)
+- Documentation: 7 (.md + .txt)
+- Build script: 1 (.sh)
+- Root README: 1 (.md)
+
+Build Command:
+g++ -std=c++11 -Wall -Wextra -O2 -Iinclude src/main.cpp src/Order.cpp src/OrderBook.cpp src/MatchingEngine.cpp src/Parser.cpp -o exchange
+
+Run Command:
+./exchange
+
+Clean Command:
+rm -f exchange *.o

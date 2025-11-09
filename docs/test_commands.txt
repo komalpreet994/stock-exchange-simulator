@@ -1,0 +1,57 @@
+# Test Commands for Stock Exchange Simulator
+# Copy and paste these commands one by one to test the system
+
+# Test 1: Add some bid orders
+ADD BID 100.00 10
+ADD BID 99.50 5
+ADD BID 99.00 15
+
+# Test 2: Display the order book
+SHOW
+
+# Test 3: Add some ask orders (no match)
+ADD ASK 101.00 8
+ADD ASK 101.50 12
+
+# Test 4: Display the order book again
+SHOW
+
+# Test 5: Add an ask that matches (crosses)
+ADD ASK 100.00 3
+
+# Test 6: View recent trades
+TRADES
+
+# Test 7: Display order book after match
+SHOW
+
+# Test 8: Add another matching order (partial fill)
+ADD ASK 99.50 20
+
+# Test 9: View trades again
+TRADES
+
+# Test 10: Display current state
+SHOW
+
+# Test 11: Remove an order (use the order ID from SHOW command)
+REMOVE 4
+
+# Test 12: Display after removal
+SHOW
+
+# Test 13: Add more orders
+ADD BID 98.00 25
+ADD ASK 102.00 30
+
+# Test 14: Final display
+SHOW
+
+# Test 15: View all trades
+TRADES
+
+# Test 16: Get help
+HELP
+
+# Test 17: Exit
+QUIT
